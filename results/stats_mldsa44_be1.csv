@@ -1,0 +1,5 @@
+# ML-DSA mode 2 (k=4,l=4,beta=78,gamma1=2^17,gamma2=95232), b_e=1 (B_e=1), attempts=200000, 36.4s
+mode,attempts,p_z,p_r,p_accept,p_fin_given_accept,t0_fail,hint_fail,signatures,verify_failures,expected_repetitions
+STD,200000,0.54063,0.42914,0.23289,0.98461,0,717,45861,0,4.361
+BTHED,200000,0.54064,0.42931,0.23297,0.98465,0,715,45878,0,4.359
+DOUBLE,200000,0.54064,0.18538,0.10104,0.98496,0,304,19905,0,10.048

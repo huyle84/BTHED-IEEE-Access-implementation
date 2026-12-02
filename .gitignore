@@ -1,0 +1,15 @@
+dilithium/
+src/bthed_sim2
+src/bthed_sim3
+src/bthed_sim5
+*.o
+Icon
+.DS_Store
+desktop.ini
+Icon?
+*.tgz
+stage2/src/bthed_fhe2
+stage2/src/bthed_fhe3
+stage2/src/bthed_fhe5
+stage2/src/bthed_cmp
+__pycache__/
